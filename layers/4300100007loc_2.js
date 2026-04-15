@@ -1,0 +1,1 @@
+var json_4300100007loc_2 = {"type":"FeatureCollection","name":"4300100007loc_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"4300100007"},"geometry":{"type":"Point","coordinates":[39.719625220138134,24.482885531225168]}}]}
